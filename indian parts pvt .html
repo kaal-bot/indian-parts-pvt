@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Parts Private Limited</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+    body{font-family:'Poppins',sans-serif;margin:0;background:#f5f5f5;color:#333}
+    header{background:#0d1b2a;color:#fff;padding:20px;text-align:center;display:flex;align-items:center;justify-content:center;gap:15px}
+    .logo{width:60px;height:60px;border-radius:50%;background:#fff;padding:5px}
+    nav{background:#1b263b;padding:12px;text-align:center;position:sticky;top:0;z-index:1000;box-shadow:0 2px 5px rgba(0,0,0,0.2)}
+    nav a{color:#fff;margin:0 15px;text-decoration:none;font-weight:600;transition:0.3s}
+    nav a:hover{color:#e63946}
+    .hero{background:linear-gradient(rgba(27,38,59,0.8),rgba(65,90,119,0.8)),url('https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&q=80');background-size:cover;background-position:center;color:#fff;text-align:center;padding:80px 20px}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;padding:40px 20px;max-width:1200px;margin:0 auto}
+    .card{background:#fff;border-radius:15px;padding:20px;text-align:center;box-shadow:0 10px 20px rgba(0,0,0,0.05);transition:0.3s;border:1px solid #eee}
+    .card:hover{transform:translateY(-10px);box-shadow:0 15px 30px rgba(0,0,0,0.1)}
+    .card img{width:100%;height:200px;object-fit:contain;margin-bottom:15px;border-radius:8px;background:#fdfdfd}
+    .btn{background:#e63946;color:#fff;padding:12px 25px;border:none;border-radius:30px;cursor:pointer;font-weight:600;width:100%;transition:0.3s;margin-top:10px}
+    .btn:hover{background:#c1121f;letter-spacing:1px}
+    .star{color:#ffb703;font-size:1.1rem;margin:5px 0}
+    .section{padding:40px 20px;max-width:1000px;margin:20px auto;background:#fff;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.05)}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;margin-top:20px}
+    .feature-box{background:#f8f9fa;padding:15px;border-radius:10px;border-left:5px solid #e63946;font-weight:500}
+    input,textarea{width:100%;max-width:500px;padding:12px;margin:10px 0;border:1px solid #ddd;border-radius:8px;font-family:inherit}
+    footer{background:#0d1b2a;color:#fff;text-align:center;padding:30px;margin-top:50px}
+    #orderList{margin-top:20px;text-align:left;max-width:500px;margin-left:auto;margin-right:auto}
+    .order-item{background:#f1f1f1;padding:10px;margin-bottom:5px;border-radius:5px;font-size:0.9rem}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://cdn-icons-png.flaticon.com/512/2972/2972185.png" class="logo" alt="Logo">
+    <div>
+        <h1 style="margin:0">Indian Parts Private Limited</h1>
+        <p style="margin:5px 0 0">Original Engine Parts | Best Manufacturing Price</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#order">Place Order</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1 style="font-size:2.5rem">Premium Quality Engine Components</h1>
+    <p style="font-size:1.2rem">Directly from Manufacturer to your Doorstep</p>
+</section>
+
+<section class="section">
+    <h2 style="text-align:center;color:#0d1b2a">Why Indian Parts?</h2>
+    <div class="features">
+        <div class="feature-box">✔ Factory Rates</div>
+        <div class="feature-box">✔ High Grade Alloys</div>
+        <div class="feature-box">✔ Performance Boost</div>
+        <div class="feature-box">✔ Pan-India Delivery</div>
+    </div>
+</section>
+
+<section id="products">
+    <h2 style="text-align:center;margin-bottom:30px">Our Bestsellers</h2>
+    <div class="products">
+
+        <div class="card">
+            <img src="https://i.postimg.cc/HsJGTCKz/piston.png" alt="Piston">
+            <h3>Engine Piston</h3>
+            <p class="star">★★★★★</p>
+            <p style="font-size:1.4rem;font-weight:600;color:#e63946">₹1,200</p>
+            <button class="btn buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.postimg.cc/zvBsbmfr/cylinder.jpg" alt="Cylinder Block">
+            <h3>V6 Cylinder Block</h3>
+            <p class="star">★★★★★</p>
+            <p style="font-size:1.4rem;font-weight:600;color:#e63946">₹2,500</p>
+            <button class="btn buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.postimg.cc/9fHHxNLZ/valves.jpg" alt="Valves">
+            <h3>Engine Valves (Set)</h3>
+            <p class="star">★★★★☆</p>
+            <p style="font-size:1.4rem;font-weight:600;color:#e63946">₹500</p>
+            <button class="btn buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.postimg.cc/7YQxN9vK/crankshaft.png" alt="Crankshaft">
+            <h3>Forged Crankshaft</h3>
+            <p class="star">★★★★★</p>
+            <p style="font-size:1.4rem;font-weight:600;color:#e63946">₹3,500</p>
+            <button class="btn buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.postimg.cc/fyDb6R5S/clucth-plate.png" alt="Clutch Plate">
+            <h3>Heavy Duty Clutch</h3>
+            <p class="star">★★★★☆</p>
+            <p style="font-size:1.4rem;font-weight:600;color:#e63946">₹1,800</p>
+            <button class="btn buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.postimg.cc/NM7s7wY1/crankcase.png" alt="Crankcase">
+            <h3>Aluminum Crankcase</h3>
+            <p class="star">★★★★★</p>
+            <p style="font-size:1.4rem;font-weight:600;color:#e63946">₹4,000</p>
+            <button class="btn buy-btn">Buy Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="order" class="section" style="text-align:center;">
+    <h2>Quick Order Form</h2>
+    <p>Fill details to confirm your order</p>
+    <form id="orderForm">
+        <input type="text" id="name" placeholder="Full Name" required><br>
+        <input type="tel" id="phone" placeholder="WhatsApp / Phone Number" required><br>
+        <input type="text" id="product" placeholder="Selected Product" required><br>
+        <textarea id="address" placeholder="Complete Delivery Address" rows="4" required></textarea><br>
+        <button class="btn" type="submit" style="max-width:500px">Confirm Order</button>
+    </form>
+    <div id="orderList"></div>
+</section>
+
+<section id="contact" class="section" style="text-align:center;background:#0d1b2a;color:#fff">
+    <h2>Connect With Us</h2>
+    <p>📞 +91 8102440397</p>
+    <p>📧 adarshbihat6473@gmail.com</p>
+    <p>📍 LNJPIT Chapra, Bihar, India</p>
+</section>
+
+<footer>
+    <p>© 2026 Indian Parts Pvt Ltd | Designed by Adarsh Singh</p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+    const DB_KEY = "indian_parts_orders";
+    
+    function getOrders(){ return JSON.parse(localStorage.getItem(DB_KEY) || "[]"); }
+    function saveOrder(order){
+        let orders = getOrders();
+        orders.push(order);
+        localStorage.setItem(DB_KEY, JSON.stringify(orders));
+    }
+
+    // Product auto-select
+    document.querySelectorAll('.buy-btn').forEach(btn => {
+        btn.addEventListener('click', function(){
+            let name = this.parentElement.querySelector('h3').innerText;
+            document.getElementById('product').value = name;
+            document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+
+    // Form Handling
+    const form = document.getElementById("orderForm");
+    form.addEventListener("submit", function(e){
+        e.preventDefault();
+        const order = {
+            name: document.getElementById('name').value,
+            phone: document.getElementById('phone').value,
+            product: document.getElementById('product').value,
+            time: new Date().toLocaleString()
+        };
+        saveOrder(order);
+        alert("✅ Order Placed Successfully for " + order.product);
+        form.reset();
+        loadOrders();
+    });
+
+    function loadOrders(){
+        let orders = getOrders();
+        if(orders.length === 0) return;
+        let html = "<h4>Recent Submissions:</h4>";
+        orders.slice(-3).reverse().forEach(o => {
+            html += `<div class="order-item">📦 <b>${o.product}</b> - ${o.name} (${o.time})</div>`;
+        });
+        document.getElementById("orderList").innerHTML = html;
+    }
+    loadOrders();
+});
+</script>
+
+</body>
+</html>
